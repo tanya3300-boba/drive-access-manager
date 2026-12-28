@@ -1,0 +1,8 @@
+{
+  "name": "drive-access-manager",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Role-based folder permissions for Google shared drives, managed from a spreadsheet with preview, confirmation and an audit log.",
+  "scripts": { "test": "node --test tests/access.test.js", "demo": "node tests/demo.js" },
+  "engines": { "node": ">=20" }
+}
